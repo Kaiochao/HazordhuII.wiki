@@ -1,0 +1,1 @@
+Welcome to the Hazordhu II wiki!
